@@ -44,5 +44,3 @@ universityLibrary.listAllBooks();
 console.log('All courses in university library:');
 console.log(universityLibrary.courses);
 
-console.log('Books by Douglas Crockford:');
-console.log(library.findBooksByAuthor('Douglas Crockford'));
